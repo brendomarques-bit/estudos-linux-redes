@@ -1,0 +1,3 @@
+cliente A sinal -60 ok
+cliente B sinal -82 fraco
+cliente C sinal -70 ok
