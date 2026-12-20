@@ -1,6 +1,4 @@
-ls 
 
-pwd
 # Monitor de sinal de clientes
 
 Programa em Python que classifica o sinal de fibra óptica dos clientes e diz quem precisa de visita técnica, com a causa provável do problema.
