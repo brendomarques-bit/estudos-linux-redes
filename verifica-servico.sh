@@ -1,5 +1,5 @@
 #!/bin/bash
-servico="cron"
+servico="$1"
 estado=$(systemctl is-active $servico)
 
 if [ "$estado" = "active" ]; then 
