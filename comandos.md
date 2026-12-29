@@ -20,3 +20,10 @@ sudo systemctl start ssh -> sobe o servico ssh
 cat ~/.ssh/id_ed25519.pub >> ~/.sshauthorizad_keys -> autoriza minha chave a entrar 
 ssh brendo@localhost -> entra na maquina por SSH com chave, sem senha
 exit -> fecha a conexao SSH
+#Semana 3 - redes IP
+- ip addr: mostra interface e IP/máscara (ex.: 172.20.187.250/20)
+- lo = loopback 127.0.0.1, eth0 = placa de rede
+- /20 = máscara CIDR, primeiros 20 bits são a rede
+- IP route: default, via = gateway, por onde sai o que não é local 
+- ping gateway, ping 8.8.8.8, ping nome separa rota de DNS
+- ping sem resposta nem sempre é rede caida, pode ser firewall
