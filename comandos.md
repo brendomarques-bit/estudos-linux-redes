@@ -27,3 +27,10 @@ exit -> fecha a conexao SSH
 - IP route: default, via = gateway, por onde sai o que não é local 
 - ping gateway, ping 8.8.8.8, ping nome separa rota de DNS
 - ping sem resposta nem sempre é rede caida, pode ser firewall
+#semana 3 - sub-redes
+-Rede /24: so o ultimo numero muda. ex: 192.168.88.0/24 vai de .0 a .255
+- .0 = rede, .1 = gateway, .255 = broadcast, .2 a .254 = hosts
+- Mascara 255.255.255.0 = /24 (24 bits travados)
+- Numero menor da barra = rede maior. /20 do WSL: 172.20.176.0 a 172.20.191.255
+-DHCP do MicroTik entrega de .10 a .254; .2 a .9 livres p/ IP fixo
+- ip addr mostra IP/mascara e brd (broadcast) calculando
