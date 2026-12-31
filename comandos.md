@@ -42,3 +42,11 @@ exit -> fecha a conexao SSH
 4. dig google.com: quem traduz nome em IP (porta 53)
 - Número funciona e nome falha = problema de DNS, não de fibra
 - dig/nslookup vem no pacote bind9-dnsutils 
+
+#Semana 3 - DHCP na pratica (MicroTik)
+- Leases: que pegou IP, qual IP e quando expira (lease de 10 min, renova sozinho)
+- D na lista = lease dinamico, entregue pelo DHCP
+- Networks: o DHCP entrega IP + mascara + gateway + DNS
+- Pool default-dhcp: 192.168.88.10 ate .254
+- .2 a .9 livres para IP fixo: IP fixo dentro da faixa do DHCP = conflito 
+- Aparelho não aparece nos leases = problema antes do DHCP (cabo, porta, wi-fi)
