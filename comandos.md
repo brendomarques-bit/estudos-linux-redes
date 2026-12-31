@@ -34,3 +34,11 @@ exit -> fecha a conexao SSH
 - Numero menor da barra = rede maior. /20 do WSL: 172.20.176.0 a 172.20.191.255
 -DHCP do MicroTik entrega de .10 a .254; .2 a .9 livres p/ IP fixo
 - ip addr mostra IP/mascara e brd (broadcast) calculando
+
+# Semana 3 - troubleshooting em camadas
+1. ip addr / ip route: tenho Ip? qual o gateway?
+2. ping -c 3 8.8.8.8: internet por número (sem DNS)
+3. ping -c 3 google.com: internet por nome (com DNS)
+4. dig google.com: quem traduz nome em IP (porta 53)
+- Número funciona e nome falha = problema de DNS, não de fibra
+- dig/nslookup vem no pacote bind9-dnsutils 
